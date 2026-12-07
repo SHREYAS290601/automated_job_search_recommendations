@@ -48397,6 +48397,48 @@
       "date_posted": null,
       "location": "Fort Worth, TX",
       "salary": null
+    },
+    {
+      "id": "2026-AI-College-Jobs|Gramian Consulting Group - General Physician - AI Evaluation|https://apply.workable.com/gramian/j/40EC1B91FE/",
+      "title": "Gramian Consulting Group - General Physician - AI Evaluation",
+      "url": "https://apply.workable.com/gramian/j/40EC1B91FE/",
+      "source_repo": "2026-AI-College-Jobs",
+      "raw_line": "| <a href=\"http://gramianconsulting.com/\"><strong>Gramian Consulting Group</strong></a> | General Physician - AI Evaluation | USA | <a href=\"https://apply.workable.com/gramian/j/40EC1B91FE/\"><img src=\"https://i.imgur.com/JpkfjIq.png\" alt=\"Apply\" width=\"70\"/></a> | 1d |",
+      "added_at": "2026-12-07T07:03:15.001034",
+      "resume_suggestion": null,
+      "is_faang": false,
+      "age_days": null,
+      "date_posted": null,
+      "location": "USA",
+      "salary": null
+    },
+    {
+      "id": "2026-AI-College-Jobs|Mindrift - Earn $70 Recording Videos at Home for AI|https://apply.workable.com/toloka-ai/j/2E9A8387DD/",
+      "title": "Mindrift - Earn $70 Recording Videos at Home for AI",
+      "url": "https://apply.workable.com/toloka-ai/j/2E9A8387DD/",
+      "source_repo": "2026-AI-College-Jobs",
+      "raw_line": "| <a href=\"https://mindrift.ai/\"><strong>Mindrift</strong></a> | Earn $70 Recording Videos at Home for AI | Charlotte, NC +4 | <a href=\"https://apply.workable.com/toloka-ai/j/2E9A8387DD/\"><img src=\"https://i.imgur.com/JpkfjIq.png\" alt=\"Apply\" width=\"70\"/></a> | 7d |",
+      "added_at": "2026-12-07T07:03:15.001034",
+      "resume_suggestion": null,
+      "is_faang": false,
+      "age_days": null,
+      "date_posted": null,
+      "location": "Charlotte, NC +4",
+      "salary": null
+    },
+    {
+      "id": "2026-AI-College-Jobs|OpenDor Media - Jr. Data Analyst - Temporary-Mat Leave Coverage|https://opendormedia.org/careers/positions/co/united-states/CD.472/data-analyst/all/",
+      "title": "OpenDor Media - Jr. Data Analyst - Temporary-Mat Leave Coverage",
+      "url": "https://opendormedia.org/careers/positions/co/united-states/CD.472/data-analyst/all/",
+      "source_repo": "2026-AI-College-Jobs",
+      "raw_line": "| <a href=\"https://opendormedia.org\"><strong>OpenDor Media</strong></a> | Jr. Data Analyst - Temporary-Mat Leave Coverage | USA | <a href=\"https://opendormedia.org/careers/positions/co/united-states/CD.472/data-analyst/all/\"><img src=\"https://i.imgur.com/JpkfjIq.png\" alt=\"Apply\" width=\"70\"/></a> | 18d |",
+      "added_at": "2026-12-07T07:03:15.001034",
+      "resume_suggestion": null,
+      "is_faang": false,
+      "age_days": null,
+      "date_posted": null,
+      "location": "USA",
+      "salary": null
     }
   ]
 }
