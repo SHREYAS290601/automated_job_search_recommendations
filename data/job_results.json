@@ -51211,6 +51211,34 @@
       "date_posted": null,
       "location": "Bothell, WA",
       "salary": null
+    },
+    {
+      "id": "2026-AI-College-Jobs|Amazon - Research Scientist I|https://www.amazon.jobs/jobs/10631671/apply",
+      "title": "Amazon - Research Scientist I",
+      "url": "https://www.amazon.jobs/jobs/10631671/apply",
+      "source_repo": "2026-AI-College-Jobs",
+      "raw_line": "| <a href=\"https://www.amazon.com\"><strong>Amazon</strong></a> | Research Scientist I | Seattle, WA | $186k/yr | <a href=\"https://www.amazon.jobs/jobs/10631671/apply\"><img src=\"https://i.imgur.com/JpkfjIq.png\" alt=\"Apply\" width=\"70\"/></a> | 3d |",
+      "added_at": "2026-12-20T21:15:25.672505",
+      "resume_suggestion": null,
+      "is_faang": true,
+      "age_days": null,
+      "date_posted": null,
+      "location": "Seattle, WA",
+      "salary": "$186k/yr"
+    },
+    {
+      "id": "2026-AI-College-Jobs|Gartner - Associate Data Analyst|https://gartner.wd5.myworkdayjobs.com/en-US/ext/job/Stamford-CT/Associate-Data-Analyst_116838",
+      "title": "Gartner - Associate Data Analyst",
+      "url": "https://gartner.wd5.myworkdayjobs.com/en-US/ext/job/Stamford-CT/Associate-Data-Analyst_116838",
+      "source_repo": "2026-AI-College-Jobs",
+      "raw_line": "| <a href=\"https://gartner.com\"><strong>Gartner</strong></a> | Associate Data Analyst | Stamford, CT +1 | <a href=\"https://gartner.wd5.myworkdayjobs.com/en-US/ext/job/Stamford-CT/Associate-Data-Analyst_116838\"><img src=\"https://i.imgur.com/JpkfjIq.png\" alt=\"Apply\" width=\"70\"/></a> | 0d |",
+      "added_at": "2026-12-20T21:15:25.672505",
+      "resume_suggestion": null,
+      "is_faang": false,
+      "age_days": null,
+      "date_posted": null,
+      "location": "Stamford, CT +1",
+      "salary": null
     }
   ]
 }
