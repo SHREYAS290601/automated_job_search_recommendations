@@ -51239,6 +51239,20 @@
       "date_posted": null,
       "location": "Stamford, CT +1",
       "salary": null
+    },
+    {
+      "id": "2026-AI-College-Jobs|ION Group - Product Management Quantitative Analyst - 2027 Leadership Development Program - Uniondale|https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6",
+      "title": "ION Group - Product Management Quantitative Analyst - 2027 Leadership Development Program - Uniondale",
+      "url": "https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6",
+      "source_repo": "2026-AI-College-Jobs",
+      "raw_line": "| <a href=\"https://iongroup.com\"><strong>ION Group</strong></a> | Product Management Quantitative Analyst - 2027 Leadership Development Program - Uniondale | Uniondale, NY | <a href=\"https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6\"><img src=\"https://i.imgur.com/JpkfjIq.png\" alt=\"Apply\" width=\"70\"/></a> | 0d |",
+      "added_at": "2026-12-22T00:12:03.853041",
+      "resume_suggestion": null,
+      "is_faang": false,
+      "age_days": null,
+      "date_posted": null,
+      "location": "Uniondale, NY",
+      "salary": null
     }
   ]
 }
